@@ -2278,3 +2278,4 @@ id,fecha,motorizado,cliente,origen,destino,detalle,precio_cliente,porcentaje_com
 2331,2026-11-27,Alirio,Angeles Guanipa,26 con 20,13 con 13,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
 2332,2026-11-27,Alirio,Monkey,Local,18 con 29,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
 2333,2026-11-27,Alirio,Monkey,Local,calle 14,,1.0,70.0,0.7,0.3,Validado,Pendiente,Pendiente
+2334,2026-11-27,Alirio,Cliente Eventual,la pollera,yanes,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
