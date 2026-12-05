@@ -2408,3 +2408,4 @@ id,fecha,motorizado,cliente,origen,destino,detalle,precio_cliente,porcentaje_com
 2469,2026-11-30,Deiby,Chalong Case,Local,Guayabita,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
 2470,2026-11-30,Deiby,Monkey,Local,Av 20 con 25,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
 2471,2026-11-30,Deiby,1313Bqto,Local,luis gomes lopez,,1.0,70.0,0.7,0.3,Validado,Pendiente,Pendiente
+2472,2026-11-30,Deiby,1313Bqto,Local,hospital,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
