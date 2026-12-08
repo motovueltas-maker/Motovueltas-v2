@@ -2304,16 +2304,16 @@ id,fecha,motorizado,cliente,origen,destino,detalle,precio_cliente,porcentaje_com
 2357,2026-11-28,Alirio,Dra Gabriela Rizzotto,terepaima,etiquetas 28,,3.5,70.0,2.45,1.05,Validado,Pendiente,Pendiente
 2359,2026-11-28,Alirio,Angeles Guanipa,Florencio Jimenez con 12 y 10,Local,,4.0,70.0,2.8,1.2,Validado,Pendiente,Pendiente
 2360,2026-11-28,Alirio,Monkey,Local,31 con 19,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
-2361,2026-11-28,Alirio,Chalong Detalles,Local,barrio la victoria,,,70.0,,,Validado,Pendiente,Pendiente
-2362,2026-11-28,Alirio,1313Bqto,Local,barrio ajuro,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
+2361,2026-11-28,Alirio,Chalong Detalles,Local,barrio la victoria,,4.0,70.0,2.8,1.2,Validado,Pendiente,Pendiente
+2362,2026-11-28,Alirio,1313Bqto,Local,barrio ajuro,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
 2363,2026-11-28,Alirio,Dhamilet Ramírez,charcutería,local,,1.0,70.0,0.7,0.3,Validado,Pendiente,Pendiente
 2364,2026-11-28,Alirio,1313Bqto,Local,19 con 20,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
 2365,2026-11-28,Alirio,1313Bqto,Local,24 con 32,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
 2366,2026-11-28,Alirio,Pizzería Nels,Local,27 con 10,,2.5,70.0,1.75,0.75,Validado,Pendiente,Pendiente
 2367,2026-11-28,Alirio,Pizzería Nels,Local,24 con 22,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
-2368,2026-11-29,Alirio,Chalong Case,Local,braseros grils,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
+2368,2026-11-29,Alirio,Chalong Case,Local,braseros grils,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
 2369,2026-11-29,Alirio,1313Bqto,Local,19 con 22,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
-2370,2026-11-29,Alirio,Chalong Case,Local,51 con 13A,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
+2370,2026-11-29,Alirio,Chalong Case,Local,51 con 13A,,4.0,70.0,2.8,1.2,Validado,Pendiente,Pendiente
 2374,2026-12-01,Omar,Chalong Detalles,Local,21 con 31,,0.0,66.66,0.0,0.0,Validado,Pendiente,Pendiente
 2375,2026-12-01,Omar,Chalong Detalles,Local,Ucla Concordia,,0.0,66.66,0.0,0.0,Validado,Pendiente,Pendiente
 2376,2026-12-01,Omar,Pinpanpon Vanessa Barraez,Local,sambil super 29,,0.0,66.66,0.0,0.0,Validado,Pendiente,Pendiente
@@ -2338,20 +2338,19 @@ id,fecha,motorizado,cliente,origen,destino,detalle,precio_cliente,porcentaje_com
 2400,2026-11-24,DanielG,1313Bqto,Local,Transporte Diana,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
 2401,2026-11-26,DanielG,1313Bqto,Local,Transporte Diana,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
 2402,2026-11-27,DanielG,1313Bqto,Local,Transporte Diana,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
-2403,2026-12-01,Alirio,Chalong Detalles,Local,Av vnzl con moran,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
-2404,2026-12-01,Alirio,Chalong Case,Local,san jose,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
+2403,2026-12-01,Alirio,Chalong Detalles,Local,Av vnzl con moran,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
+2404,2026-12-01,Alirio,Chalong Case,Local,san jose,,4.0,70.0,2.8,1.2,Validado,Pendiente,Pendiente
 2405,2026-12-01,Alirio,1313Bqto,Local,15 con 30,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
 2406,2026-12-01,Alirio,1313Bqto,Local,44 con 18,,3.0,70.0,2.1,0.9,Validado,Pendiente,Pendiente
-2407,2026-12-02,Alirio,Chalong Case,Local,Urb el recreo 98,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
-2408,2026-12-02,Alirio,Chalong Case,Local,IUJO,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
-2409,2026-12-02,Alirio,Dra Gabriela Rizzotto,terepaima,24 con 41,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
-2410,2026-12-02,Alirio,Pinpanpon Vanessa Barraez,Local,colinas de santa rosa,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
-2411,2026-12-02,Alirio,Chalong Case,Local,19 con 11,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
-2412,2026-12-02,Alirio,Chalong Case,Local,residencial las trinitarias,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
-2413,2026-12-02,Alirio,Cliente Eventual,Av 20 con 12,pueblo nuevo,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
+2407,2026-12-02,Alirio,Chalong Case,Local,Urb el recreo 98,,4.0,70.0,2.8,1.2,Validado,Pendiente,Pendiente
+2408,2026-12-02,Alirio,Chalong Case,Local,IUJO,,4.0,70.0,2.8,1.2,Validado,Pendiente,Pendiente
+2409,2026-12-02,Alirio,Dra Gabriela Rizzotto,terepaima,24 con 41,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
+2410,2026-12-02,Alirio,Pinpanpon Vanessa Barraez,Local,colinas de santa rosa,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
+2411,2026-12-02,Alirio,Chalong Case,Local,19 con 11,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
+2412,2026-12-02,Alirio,Chalong Case,Local,residencial las trinitarias,,2.5,70.0,1.75,0.75,Validado,Pendiente,Pendiente
+2413,2026-12-02,Alirio,Cliente Eventual,Av 20 con 12,pueblo nuevo,,4.0,70.0,2.8,1.2,Validado,Pendiente,Pendiente
 2414,2026-12-02,Alirio,1313Bqto,Local,ribereña,,1.0,70.0,0.7,0.3,Validado,Pendiente,Pendiente
-2415,2026-12-02,Alirio,1313Bqto,Local,fundarala,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
-2416,2026-12-03,Alirio,Candy Cakes Michelle,Local,13b con 51,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
+2415,2026-12-02,Alirio,1313Bqto,Local,fundarala,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
 2417,2026-12-03,Alirio,Cliente Eventual,trabajo,casa,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
 2418,2026-12-03,Alirio,Rori,andres bello,parque undustrial,,5.0,70.0,3.5,1.5,Validado,Pendiente,Pendiente
 2419,2026-12-03,Alirio,Chalong Detalles,Local,Urb las trinitarias,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
