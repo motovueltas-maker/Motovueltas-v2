@@ -2402,20 +2402,20 @@ id,fecha,motorizado,cliente,origen,destino,detalle,precio_cliente,porcentaje_com
 2466,2026-11-30,Deiby,Chalong Case,Local,27 con 30,,3.0,70.0,2.1,0.9,Validado,Pendiente,Pendiente
 2467,2026-11-30,Deiby,Chalong Detalles,Local,ciudad roca,,3.5,70.0,2.45,1.05,Validado,Pendiente,Pendiente
 2468,2026-11-30,Deiby,Chalong Detalles,Local,21 con 31,,2.5,70.0,1.75,0.75,Validado,Pendiente,Pendiente
-2469,2026-11-30,Deiby,Chalong Case,Local,Guayabita,,,70.0,,,Validado,Pendiente,Pendiente
+2469,2026-11-30,Deiby,Chalong Case,Local,Guayabita,,1.0,70.0,0.7,0.3,Validado,Pendiente,Pendiente
 2470,2026-11-30,Deiby,Monkey,Local,Av 20 con 25,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
 2471,2026-11-30,Deiby,1313Bqto,Local,luis gomes lopez,,1.0,70.0,0.7,0.3,Validado,Pendiente,Pendiente
 2472,2026-11-30,Deiby,1313Bqto,Local,hospital,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
-2473,2026-12-02,Deiby,Clinivet,lisbeth,local,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
+2473,2026-12-02,Deiby,Clinivet,lisbeth,local,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
 2474,2026-12-02,Deiby,Chalong Case,Local,cancha deportiva,,7.0,70.0,4.9,2.1,Validado,Pendiente,Pendiente
 2475,2026-12-02,Deiby,1313Bqto,Local,36 con 18,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
-2476,2026-12-02,Deiby,Cliente Eventual,promar nueva segovia,honin,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
+2476,2026-12-02,Deiby,Cliente Eventual,promar nueva segovia,honin,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
 2477,2026-11-28,Deiby,1313Bqto,Local,transporte Dia,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
 2478,2026-12-01,Deiby,1313Bqto,Local,transporte Diana,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
 2479,2026-12-03,Deiby,1313Bqto,Local,24 con 5,,1.0,70.0,0.7,0.3,Validado,Pendiente,Pendiente
 2480,2026-12-03,Deiby,Monkey,Local,17 con 27,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
 2481,2026-12-03,Deiby,Monkey,Local,28 con 8,,1.5,70.0,1.05,0.45,Validado,Pendiente,Pendiente
-2482,2026-12-03,Deiby,Pizzería Nels,Local,23 con 31,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
+2482,2026-12-03,Deiby,Pizzería Nels,Local,23 con 31,,1.5,70.0,1.05,0.45,Validado,Pendiente,Pendiente
 2483,2026-12-03,Deiby,1313Bqto,Local,25 con Av 20,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
 2484,2026-12-03,Deiby,Monkey,Local,18 con 15,,1.0,70.0,0.7,0.3,Validado,Pendiente,Pendiente
 2485,2026-12-03,Deiby,1313Bqto,Local,colinas santa rosa,,3.0,70.0,2.1,0.9,Validado,Pendiente,Pendiente
@@ -2453,13 +2453,13 @@ id,fecha,motorizado,cliente,origen,destino,detalle,precio_cliente,porcentaje_com
 2517,2026-12-05,DanielG,1313Bqto,Local,sambil,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
 2518,2026-12-05,DanielG,1313Bqto,Local,vargas con 18,,1.0,70.0,0.7,0.3,Validado,Pendiente,Pendiente
 2519,2026-12-05,DanielG,1313Bqto,Local,Urb del este Av concordia,,2.5,70.0,1.75,0.75,Validado,Pendiente,Pendiente
-2520,2026-12-04,Deiby,Chalong Case,Local,Av palmar,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
-2521,2026-12-04,Deiby,Chalong Case,Local,15 con 23,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
-2522,2026-12-04,Deiby,Chalong Detalles,Local,Av 20 con 39,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
+2520,2026-12-04,Deiby,Chalong Case,Local,Av palmar,,4.0,70.0,2.8,1.2,Validado,Pendiente,Pendiente
+2521,2026-12-04,Deiby,Chalong Case,Local,15 con 23,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
+2522,2026-12-04,Deiby,Chalong Detalles,Local,Av 20 con 39,,3.5,70.0,2.45,1.05,Validado,Pendiente,Pendiente
 2523,2026-12-04,Deiby,1313Bqto,Local,38 con 33,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
 2524,2026-12-04,Deiby,1313Bqto,Local,hospital,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
 2525,2026-12-04,Deiby,1313Bqto,Local,13 con 26a,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
-2526,2026-12-04,Deiby,1313Bqto,Local,Av Vnzl con 20,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
+2526,2026-12-04,Deiby,1313Bqto,Local,Av Vnzl con 20,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
 2527,2026-12-04,Deiby,1313Bqto,Local,Hotel caribe suite,,5.0,70.0,3.5,1.5,Validado,Pendiente,Pendiente
 2528,2026-12-04,Deiby,1313Bqto,Local,23 y 24,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
 2529,2026-12-05,Deiby,1313Bqto,Local,transporte diana,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
