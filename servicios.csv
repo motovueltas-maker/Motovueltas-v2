@@ -2246,9 +2246,9 @@ id,fecha,motorizado,cliente,origen,destino,detalle,precio_cliente,porcentaje_com
 2299,2026-11-25,DanielG,1313Bqto,Local,23 con 24,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
 2300,2026-11-26,DanielG,1313Bqto,Local,38 con 39,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
 2301,2026-11-27,DanielG,Cliente Eventual,parque del este,19 con av lara,,4.0,70.0,2.8,1.2,Validado,Pendiente,Pendiente
-2302,2026-11-27,DanielG,Chalong Case,Local,"Envios (Mrw, Zoom y Lae)",,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
+2302,2026-11-27,DanielG,Chalong Case,Local,"Envios (Mrw, Zoom y Lae)",,4.5,70.0,3.15,1.35,Validado,Pendiente,Pendiente
 2303,2026-11-27,DanielG,Monkey,Local,Barrio Union,,3.0,70.0,2.1,0.9,Validado,Pendiente,Pendiente
-2304,2026-11-27,DanielG,Chalong Case,Local,28 con 38 y 39 (ida y vuelta),,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
+2304,2026-11-27,DanielG,Chalong Case,Local,28 con 38 y 39 (ida y vuelta),,4.5,70.0,3.15,1.35,Validado,Pendiente,Pendiente
 2305,2026-11-27,DanielG,1313Bqto,Local,20 con 31,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
 2306,2026-11-27,DanielG,Monkey,Local,8 con 19,,1.0,70.0,0.7,0.3,Validado,Pendiente,Pendiente
 2307,2026-11-27,DanielG,1313Bqto,Local,Urb Villas del Valle,,3.0,70.0,2.1,0.9,Validado,Pendiente,Pendiente
@@ -2322,20 +2322,20 @@ id,fecha,motorizado,cliente,origen,destino,detalle,precio_cliente,porcentaje_com
 2383,2026-11-29,Deiby,Monkey,Local,Rsdc manantial,,2.5,70.0,1.75,0.75,Validado,Pendiente,Pendiente
 2384,2026-11-29,Deiby,1313Bqto,Local,16 con 40,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
 2385,2026-11-29,Deiby,1313Bqto,Local,36 con 17,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
-2386,2026-11-28,DanielG,Chalong Detalles,Local,21 con 31,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
-2387,2026-11-28,DanielG,Chalong Detalles,Local,Ucla de la concordian,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
-2388,2026-11-28,DanielG,Pinpanpon Vanessa Barraez,Local,Sambil super 29,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
-2389,2026-11-28,DanielG,Chalong Case,Local,AV riberena,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
-2390,2026-11-28,DanielG,Candy Cakes Michelle,Local,comisaria de pataepalo,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
+2386,2026-11-28,DanielG,Chalong Detalles,Local,21 con 31,,3.0,70.0,2.1,0.9,Validado,Pendiente,Pendiente
+2387,2026-11-28,DanielG,Chalong Detalles,Local,Ucla de la concordian,,3.0,70.0,2.1,0.9,Validado,Pendiente,Pendiente
+2388,2026-11-28,DanielG,Pinpanpon Vanessa Barraez,Local,Sambil super 29,,1.5,70.0,1.05,0.45,Validado,Pendiente,Pendiente
+2389,2026-11-28,DanielG,Chalong Case,Local,AV riberena,,4.0,70.0,2.8,1.2,Validado,Pendiente,Pendiente
+2390,2026-11-28,DanielG,Candy Cakes Michelle,Local,comisaria de pataepalo,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
 2391,2026-11-28,DanielG,KingSport Maricela,Este,san vicente,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
 2392,2026-11-28,DanielG,1313Bqto,Local,veragacha,,7.0,70.0,4.9,2.1,Validado,Pendiente,Pendiente
 2393,2026-11-28,DanielG,1313Bqto,Local,15 con 12,,1.0,70.0,0.7,0.3,Validado,Pendiente,Pendiente
 2394,2026-11-29,DanielG,Monkey,Local,calle 39 con 9,,2.5,70.0,1.75,0.75,Validado,Pendiente,Pendiente
-2395,2026-11-29,DanielG,Chalong Case,Local,calle 27 con 27,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
+2395,2026-11-29,DanielG,Chalong Case,Local,calle 27 con 27,,3.0,70.0,2.1,0.9,Validado,Pendiente,Pendiente
 2396,2026-11-29,DanielG,Monkey,Local,9 con 25,,1.0,70.0,0.7,0.3,Validado,Pendiente,Pendiente
 2397,2026-11-29,DanielG,Pizzería Nels,Local,22 con 29,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
 2398,2026-11-29,DanielG,1313Bqto,Local,calle 13 con riberena,,1.0,70.0,0.7,0.3,Validado,Pendiente,Pendiente
-2399,2026-11-29,DanielG,1313Bqto,Local,fundalara,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
+2399,2026-11-29,DanielG,1313Bqto,Local,fundalara,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
 2400,2026-11-24,DanielG,1313Bqto,Local,Transporte Diana,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
 2401,2026-11-26,DanielG,1313Bqto,Local,Transporte Diana,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
 2402,2026-11-27,DanielG,1313Bqto,Local,Transporte Diana,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
@@ -2357,19 +2357,19 @@ id,fecha,motorizado,cliente,origen,destino,detalle,precio_cliente,porcentaje_com
 2418,2026-12-03,Alirio,Rori,andres bello,parque undustrial,,5.0,70.0,3.5,1.5,Validado,Pendiente,Pendiente
 2419,2026-12-03,Alirio,Chalong Detalles,Local,Urb las trinitarias,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
 2420,2026-12-03,Alirio,Monkey,Local,19 con 28,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
-2421,2026-11-30,DanielG,Chalong Case,Local,16 con 31,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
-2422,2026-11-30,DanielG,Chalong Case,Local,21 con 13,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
-2423,2026-11-30,DanielG,Chalong Case,Local,palacio municipal,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
-2424,2026-11-30,DanielG,Clinivet,katrine pire,local,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
+2421,2026-11-30,DanielG,Chalong Case,Local,16 con 31,,3.0,70.0,2.1,0.9,Validado,Pendiente,Pendiente
+2422,2026-11-30,DanielG,Chalong Case,Local,21 con 13,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
+2423,2026-11-30,DanielG,Chalong Case,Local,palacio municipal,,2.5,70.0,1.75,0.75,Validado,Pendiente,Pendiente
+2424,2026-11-30,DanielG,Clinivet,katrine pire,local,,1.0,70.0,0.7,0.3,Validado,Pendiente,Pendiente
 2425,2026-11-30,DanielG,Candy Cakes Michelle,Local,rodeo gril,,3.5,70.0,2.45,1.05,Validado,Pendiente,Pendiente
-2426,2026-11-30,DanielG,Chalong Case,Local,19 con 24,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
-2427,2026-11-30,DanielG,Chalong Case,Local,24 con 17,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
-2428,2026-11-30,DanielG,Chalong Case,Local,pedroleon con 59,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
+2426,2026-11-30,DanielG,Chalong Case,Local,19 con 24,,2.5,70.0,1.75,0.75,Validado,Pendiente,Pendiente
+2427,2026-11-30,DanielG,Chalong Case,Local,24 con 17,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
+2428,2026-11-30,DanielG,Chalong Case,Local,pedroleon con 59,,4.0,70.0,2.8,1.2,Validado,Pendiente,Pendiente
 2429,2026-11-30,DanielG,Monkey,Local,ribereña,,1.0,70.0,0.7,0.3,Validado,Pendiente,Pendiente
-2430,2026-11-30,DanielG,Chalong Case,Local,super maxi market,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
-2431,2026-11-30,DanielG,Chalong Case,Local,18 con 37,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
-2432,2026-11-30,DanielG,Chalong Detalles,Local,Urb la puerta,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
-2433,2026-11-30,DanielG,Chalong Detalles,Local,ansa park,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
+2430,2026-11-30,DanielG,Chalong Case,Local,super maxi market,,5.0,70.0,3.5,1.5,Validado,Pendiente,Pendiente
+2431,2026-11-30,DanielG,Chalong Case,Local,18 con 37,,3.5,70.0,2.45,1.05,Validado,Pendiente,Pendiente
+2432,2026-11-30,DanielG,Chalong Detalles,Local,Urb la puerta,,5.0,70.0,3.5,1.5,Validado,Pendiente,Pendiente
+2433,2026-11-30,DanielG,Chalong Detalles,Local,ansa park,,1.5,70.0,1.05,0.45,Validado,Pendiente,Pendiente
 2434,2026-11-30,DanielG,Monkey,Local,Urb la estacion la 30,,2.5,70.0,1.75,0.75,Validado,Pendiente,Pendiente
 2435,2026-11-30,DanielG,1313Bqto,Local,13 con  ribereña,,1.0,70.0,0.7,0.3,Validado,Pendiente,Pendiente
 2436,2026-11-30,DanielG,1313Bqto,Local,Av 20 con 9,,1.0,70.0,0.7,0.3,Validado,Pendiente,Pendiente
@@ -2377,28 +2377,28 @@ id,fecha,motorizado,cliente,origen,destino,detalle,precio_cliente,porcentaje_com
 2438,2026-11-30,DanielG,1313Bqto,Local,13 con 16,,1.0,70.0,0.7,0.3,Validado,Pendiente,Pendiente
 2439,2026-11-30,DanielG,1313Bqto,Local,via cercado,,4.0,70.0,2.8,1.2,Validado,Pendiente,Pendiente
 2440,2026-11-30,DanielG,1313Bqto,Local,ruezga norte,,3.0,70.0,2.1,0.9,Validado,Pendiente,Pendiente
-2441,2026-11-30,DanielG,KingSport Maricela,este,centro,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
+2441,2026-11-30,DanielG,KingSport Maricela,este,centro,,3.0,70.0,2.1,0.9,Validado,Pendiente,Pendiente
 2442,2026-12-01,DanielG,Dhamilet Ramírez,pollo market,14 con 17,,1.0,70.0,0.7,0.3,Validado,Pendiente,Pendiente
-2443,2026-12-01,DanielG,Chalong Case,Local,torre bel,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
-2444,2026-12-01,DanielG,Clinivet,lisbeth,local,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
-2445,2026-12-01,DanielG,KingSport Maricela,centro,62 con 13,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
-2446,2026-12-01,DanielG,Chalong Case,Local,20 con 11,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
-2447,2026-12-01,DanielG,Chalong Case,Local,sambil,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
-2448,2026-12-01,DanielG,Chalong Case,Local,vargas con abogados,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
-2449,2026-12-01,DanielG,Chalong Case,Local,carrera 19 con 11,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
-2450,2026-12-01,DanielG,1313Bqto,Local,luis gomes lopez,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
+2443,2026-12-01,DanielG,Chalong Case,Local,torre bel,,1.0,70.0,0.7,0.3,Validado,Pendiente,Pendiente
+2444,2026-12-01,DanielG,Clinivet,lisbeth,local,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
+2445,2026-12-01,DanielG,KingSport Maricela,centro,62 con 13,,4.5,70.0,3.15,1.35,Validado,Pendiente,Pendiente
+2446,2026-12-01,DanielG,Chalong Case,Local,20 con 11,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
+2447,2026-12-01,DanielG,Chalong Case,Local,sambil,,1.5,70.0,1.05,0.45,Validado,Pendiente,Pendiente
+2448,2026-12-01,DanielG,Chalong Case,Local,vargas con abogados,,2.5,70.0,1.75,0.75,Validado,Pendiente,Pendiente
+2449,2026-12-01,DanielG,Chalong Case,Local,carrera 19 con 11,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
+2450,2026-12-01,DanielG,1313Bqto,Local,luis gomes lopez,,1.0,70.0,0.7,0.3,Validado,Pendiente,Pendiente
 2451,2026-12-01,DanielG,1313Bqto,Local,san jacinto,,3.0,70.0,2.1,0.9,Validado,Pendiente,Pendiente
-2452,2026-12-02,DanielG,Candy Cakes Michelle,Local,sambil,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
-2453,2026-12-02,DanielG,Chalong Case,Local,plaza ceiba cbdr,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
-2454,2026-12-02,DanielG,Chalong Case,Local,Urb romulo,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
-2455,2026-12-02,DanielG,Chalong Case,Local,Av con 11,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
-2456,2026-12-02,DanielG,Chalong Case,Local,torre bel,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
+2452,2026-12-02,DanielG,Candy Cakes Michelle,Local,sambil,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
+2453,2026-12-02,DanielG,Chalong Case,Local,plaza ceiba cbdr,,2.5,70.0,1.75,0.75,Validado,Pendiente,Pendiente
+2454,2026-12-02,DanielG,Chalong Case,Local,Urb romulo,,5.0,70.0,3.5,1.5,Validado,Pendiente,Pendiente
+2455,2026-12-02,DanielG,Chalong Case,Local,Av  20 con 11,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
+2456,2026-12-02,DanielG,Chalong Case,Local,torre bel,,1.0,70.0,0.7,0.3,Validado,Pendiente,Pendiente
 2457,2026-12-02,DanielG,1313Bqto,Local,19 con 39,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
 2458,2026-12-02,DanielG,1313Bqto,Local,Urb cheguevara,,5.0,70.0,3.5,1.5,Validado,Pendiente,Pendiente
-2459,2026-12-03,DanielG,Chalong Detalles,Local,Urb mendera plaza,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
+2459,2026-12-03,DanielG,Chalong Detalles,Local,Urb mendera plaza,,4.0,70.0,2.8,1.2,Validado,Pendiente,Pendiente
 2460,2026-12-03,DanielG,Monkey,Local,barrion union,,3.0,70.0,2.1,0.9,Validado,Pendiente,Pendiente
 2461,2026-12-03,DanielG,Monkey,Local,32 con 24,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
-2462,2026-12-03,DanielG,Chalong Case,Local,nueva segovia,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
+2462,2026-12-03,DanielG,Chalong Case,Local,nueva segovia,,1.0,70.0,0.7,0.3,Validado,Pendiente,Pendiente
 2463,2026-12-03,DanielG,1313Bqto,Local,44 con 17,,3.0,70.0,2.1,0.9,Validado,Pendiente,Pendiente
 2464,2026-12-03,DanielG,Monkey,Local,hotel lancelot,,1.0,70.0,0.7,0.3,Validado,Pendiente,Pendiente
 2465,2026-11-30,Deiby,Chalong Case,Local,nueva segovia,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
@@ -2436,23 +2436,23 @@ id,fecha,motorizado,cliente,origen,destino,detalle,precio_cliente,porcentaje_com
 2497,2026-12-04,Alirio,Chalong Case,Local,Urb los libertadores,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
 2498,2026-12-04,Alirio,Chalong Case,Local,Av abogados con 14,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
 2499,2026-12-04,DanielG,Candy Cakes Michelle,Local,37 con vnzl,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
-2500,2026-12-04,DanielG,Chalong Detalles,Local,torre finaciera,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
-2501,2026-12-04,DanielG,KingSport Maricela,centro,Av 20 co 27,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
-2502,2026-12-04,DanielG,Fresas Delivery Rebeca,Local,calle los camagos,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
-2503,2026-12-04,DanielG,Fresas Delivery Rebeca,Local,Urb villa esmeralda,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
-2504,2026-12-04,DanielG,Fresas Delivery Rebeca,Local,maria rebeca,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
-2505,2026-12-04,DanielG,Clinivet,katerine pire,local,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
+2500,2026-12-04,DanielG,Chalong Detalles,Local,torre finaciera,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
+2501,2026-12-04,DanielG,KingSport Maricela,centro,Av 20 co 27,,2.5,70.0,1.75,0.75,Validado,Pendiente,Pendiente
+2502,2026-12-04,DanielG,Fresas Delivery Rebeca,Local,calle los camagos,,2.5,70.0,1.75,0.75,Validado,Pendiente,Pendiente
+2503,2026-12-04,DanielG,Fresas Delivery Rebeca,Local,Urb villa esmeralda,,5.0,70.0,3.5,1.5,Validado,Pendiente,Pendiente
+2504,2026-12-04,DanielG,Fresas Delivery Rebeca,Local,maria rebeca,,2.5,70.0,1.75,0.75,Validado,Pendiente,Pendiente
+2505,2026-12-04,DanielG,Clinivet,katerine pire,local,,2.5,70.0,1.75,0.75,Validado,Pendiente,Pendiente
 2506,2026-12-04,DanielG,1313Bqto,Local,Urb amanecer Cbdr,,5.0,70.0,3.5,1.5,Validado,Pendiente,Pendiente
 2507,2026-12-04,DanielG,1313Bqto,Local,Cbdr la  Mandera,,4.0,70.0,2.8,1.2,Validado,Pendiente,Pendiente
 2508,2026-12-04,DanielG,1313Bqto,Local,22 con 26,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
 2509,2026-12-04,DanielG,1313Bqto,Local,13 con 18,,1.0,70.0,0.7,0.3,Validado,Pendiente,Pendiente
-2510,2026-12-05,DanielG,Chalong Detalles,Local,41 con 31,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
-2511,2026-12-05,DanielG,Chalong Detalles,Local,los apamantes,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
+2510,2026-12-05,DanielG,Chalong Detalles,Local,41 con 31,,3.5,70.0,2.45,1.05,Validado,Pendiente,Pendiente
+2511,2026-12-05,DanielG,Chalong Detalles,Local,los apamantes,,4.5,70.0,3.15,1.35,Validado,Pendiente,Pendiente
 2512,2026-12-05,DanielG,Candy Cakes Michelle,Local,plaza los abuelos,,2.5,70.0,1.75,0.75,Validado,Pendiente,Pendiente
-2513,2026-12-05,DanielG,Chalong Case,Local,agua viva,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
-2514,2026-12-05,DanielG,Chalong Case,Local,Edif  las trinitarias,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
+2513,2026-12-05,DanielG,Chalong Case,Local,agua viva,,4.0,70.0,2.8,1.2,Validado,Pendiente,Pendiente
+2514,2026-12-05,DanielG,Chalong Case,Local,Edif  las trinitarias,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
 2515,2026-12-05,DanielG,Pinpanpon Vanessa Barraez,Local,Av 2   Carucieña,,6.0,70.0,4.2,1.8,Validado,Pendiente,Pendiente
-2516,2026-12-05,DanielG,Chalong Case,Local,13b con 62,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
+2516,2026-12-05,DanielG,Chalong Case,Local,13b con 62,,4.0,70.0,2.8,1.2,Validado,Pendiente,Pendiente
 2517,2026-12-05,DanielG,1313Bqto,Local,sambil,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
 2518,2026-12-05,DanielG,1313Bqto,Local,vargas con 18,,1.0,70.0,0.7,0.3,Validado,Pendiente,Pendiente
 2519,2026-12-05,DanielG,1313Bqto,Local,Urb del este Av concordia,,2.5,70.0,1.75,0.75,Validado,Pendiente,Pendiente
