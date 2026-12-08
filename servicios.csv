@@ -2222,13 +2222,13 @@ id,fecha,motorizado,cliente,origen,destino,detalle,precio_cliente,porcentaje_com
 2274,2026-11-23,DanielG,1313Bqto,Local,Rectorado de la Ucla,,1.0,70.0,0.7,0.3,Validado,Pendiente,Pendiente
 2275,2026-11-23,DanielG,1313Bqto,Local,Av. El Placer,,4.0,70.0,2.8,1.2,Validado,Pendiente,Pendiente
 2276,2026-11-23,DanielG,1313Bqto,Local,colinas el viento,,3.0,70.0,2.1,0.9,Validado,Pendiente,Pendiente
-2277,2026-11-23,Alirio,Adrys,Local,27 con Cjon. 27,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
-2278,2026-11-23,Alirio,Rep Arteaga Norexi,Local,zona Indst,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
-2279,2026-11-23,Alirio,Rori,Local,parque industrial,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
-2280,2026-11-23,Alirio,Chalong Detalles,Local,Rio lama 16,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
-2281,2026-11-23,Alirio,Clinivet,Rizzotto,local,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
-2282,2026-11-23,Alirio,Clinivet,Dr katerine pire,local,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
-2284,2026-11-23,Alirio,Chalong Detalles,Local,Av negro primero,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
+2277,2026-11-23,Alirio,Adrys,Local,27 con Cjon. 27,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
+2278,2026-11-23,Alirio,Rep Arteaga Norexi,Local,zona Indst,,4.0,70.0,2.8,1.2,Validado,Pendiente,Pendiente
+2279,2026-11-23,Alirio,Rori,Local,parque industrial,,5.0,70.0,3.5,1.5,Validado,Pendiente,Pendiente
+2280,2026-11-23,Alirio,Chalong Detalles,Local,Rio lama 16,,1.0,70.0,0.7,0.3,Validado,Pendiente,Pendiente
+2281,2026-11-23,Alirio,Clinivet,Rizzotto,local,,1.0,70.0,0.7,0.3,Validado,Pendiente,Pendiente
+2282,2026-11-23,Alirio,Clinivet,Dr katerine pire,local,,2.5,70.0,1.75,0.75,Validado,Pendiente,Pendiente
+2284,2026-11-23,Alirio,Chalong Detalles,Local,Av negro primero,,2.5,70.0,1.75,0.75,Validado,Pendiente,Pendiente
 2285,2026-11-23,Alirio,1313Bqto,Local,Av. 20 con 37,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
 2286,2026-11-23,Deiby,Rep Arteaga Norexi,Local,zona instrl,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
 2287,2026-11-23,Deiby,1313Bqto,Local,bararida,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
@@ -2256,29 +2256,29 @@ id,fecha,motorizado,cliente,origen,destino,detalle,precio_cliente,porcentaje_com
 2309,2026-11-27,DanielG,1313Bqto,Local,Bararida vereda 11,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
 2310,2026-11-27,DanielG,1313Bqto,Local,Av 20 con 37,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
 2311,2026-11-27,DanielG,1313Bqto,Local,16 con 30,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
-2312,2026-11-25,Alirio,Cliente Eventual,quincalla,Mrw de la calle 9 con 21,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
+2312,2026-11-25,Alirio,Cliente Eventual,quincalla,Mrw de la calle 9 con 21,,1.0,70.0,0.7,0.3,Validado,Pendiente,Pendiente
 2313,2026-11-25,Alirio,KingSport Maricela,centro,Urb trinitarias,,2.5,70.0,1.75,0.75,Validado,Pendiente,Pendiente
-2314,2026-11-25,Alirio,Chalong Case,21 con 10,local,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
-2315,2026-11-25,Alirio,Clinivet,local,Zoomedical,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
-2316,2026-11-25,Alirio,Clinivet,Local,calle 6 con 19,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
+2314,2026-11-25,Alirio,Chalong Case,21 con 10,local,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
+2315,2026-11-25,Alirio,Clinivet,local,Zoomedical,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
+2316,2026-11-25,Alirio,Clinivet,Local,calle 6 con 19,,1.5,70.0,1.05,0.45,Validado,Pendiente,Pendiente
 2317,2026-11-25,Alirio,Cliente Eventual,28 con 17,CC rio lama,,2.5,70.0,1.75,0.75,Validado,Pendiente,Pendiente
-2318,2026-11-25,Alirio,Chalong Case,Local,25 con Av 20,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
-2319,2026-11-25,Alirio,Clinivet,Katerine pire,Local,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
+2318,2026-11-25,Alirio,Chalong Case,Local,25 con Av 20,,2.5,70.0,1.75,0.75,Validado,Pendiente,Pendiente
+2319,2026-11-25,Alirio,Clinivet,Katerine pire,Local,,2.5,70.0,1.75,0.75,Validado,Pendiente,Pendiente
 2320,2026-11-25,Alirio,Rep Arteaga Norexi,local,Suspenciones Lj,,5.0,70.0,3.5,1.5,Validado,Pendiente,Pendiente
-2321,2026-11-25,Alirio,Adrys,Local,Av. Vnzl con 10,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
-2322,2026-11-25,Alirio,Chalong Case,Local,Terminal de pasajeros,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
-2323,2026-11-25,Alirio,Chalong Case,Local,Urb Colinas de,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
+2321,2026-11-25,Alirio,Adrys,Local,Av. Vnzl con 10,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
+2322,2026-11-25,Alirio,Chalong Case,Local,Terminal de pasajeros,,3.5,70.0,2.45,1.05,Validado,Pendiente,Pendiente
+2323,2026-11-25,Alirio,Chalong Case,Local,Urb Colinas de,,3.0,70.0,2.1,0.9,Validado,Pendiente,Pendiente
 2324,2026-11-25,Alirio,1313Bqto,Local,18 con 23,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
-2325,2026-11-27,Alirio,Candy Cakes Michelle,Local,Destacamento 121,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
+2325,2026-11-27,Alirio,Candy Cakes Michelle,Local,Destacamento 121,,1.0,70.0,0.7,0.3,Validado,Pendiente,Pendiente
 2326,2026-11-27,Alirio,Monkey,Local,santa elena,,2.5,70.0,1.75,0.75,Validado,Pendiente,Pendiente
-2327,2026-11-27,Alirio,Cliente Eventual,15 con 23,Av. 20 c0n 28,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
-2328,2026-11-27,Alirio,1313Bqto,Local,15 con 30,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
+2327,2026-11-27,Alirio,Harmonia Skarlet,15 con 23,Av. 20 c0n 28,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
+2328,2026-11-27,Alirio,1313Bqto,Local,15 con 30,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
 2329,2026-11-27,Alirio,Candy Cakes Michelle,Local,45 con 27,,3.0,70.0,2.1,0.9,Validado,Pendiente,Pendiente
 2330,2026-11-27,Alirio,1313Bqto,Local,Av libtd con 37,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
-2331,2026-11-27,Alirio,Angeles Guanipa,26 con 20,13 con 13,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
+2331,2026-11-27,Alirio,Angeles Guanipa,26 con 20,13 con 13,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
 2332,2026-11-27,Alirio,Monkey,Local,18 con 29,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
 2333,2026-11-27,Alirio,Monkey,Local,calle 14,,1.0,70.0,0.7,0.3,Validado,Pendiente,Pendiente
-2334,2026-11-27,Alirio,Cliente Eventual,la pollera,yanes,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
+2334,2026-11-27,Alirio,Cliente Eventual,la pollera,yanes,,1.0,70.0,0.7,0.3,Validado,Pendiente,Pendiente
 2335,2026-11-28,Omar,Greychit Contreras,Cptal plaza (centro comercial antonio),local,,0.0,66.66,0.0,0.0,Validado,Pendiente,Pendiente
 2336,2026-11-24,Deiby,1313Bqto,Local,luis gomez lopez,,1.0,70.0,0.7,0.3,Validado,Pendiente,Pendiente
 2337,2026-11-24,Deiby,Monkey,Local,cabudare,,4.0,70.0,2.8,1.2,Validado,Pendiente,Pendiente
@@ -2299,10 +2299,9 @@ id,fecha,motorizado,cliente,origen,destino,detalle,precio_cliente,porcentaje_com
 2352,2026-11-27,Deiby,1313Bqto,Local,Cardonal,,3.0,70.0,2.1,0.9,Validado,Pendiente,Pendiente
 2353,2026-11-27,Deiby,Monkey,Local,ciudad rooca,,3.5,70.0,2.45,1.05,Validado,Pendiente,Pendiente
 2354,2026-11-27,Deiby,Monkey,Local,manzano,,3.5,70.0,2.45,1.05,Validado,Pendiente,Pendiente
-2355,2026-11-28,Alirio,Dra Gabriela Rizzotto,etiquetas 28,mercado terepaima,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
-2356,2026-11-28,Alirio,Dra Gabriela Rizzotto,terepaima,clinivet,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
+2355,2026-11-28,Alirio,Dra Gabriela Rizzotto,etiquetas 28,mercado terepaima,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
+2356,2026-11-28,Alirio,Dra Gabriela Rizzotto,terepaima,clinivet,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
 2357,2026-11-28,Alirio,Dra Gabriela Rizzotto,terepaima,etiquetas 28,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
-2358,2026-11-28,Alirio,Dra Gabriela Rizzotto,etiquetas 28,terepaima,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
 2359,2026-11-28,Alirio,Angeles Guanipa,Florencio Jimenez con 12 y 10,Local,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
 2360,2026-11-28,Alirio,Monkey,Local,31 con 19,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
 2361,2026-11-28,Alirio,Chalong Detalles,Local,barrio la victoria,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
