@@ -2351,9 +2351,9 @@ id,fecha,motorizado,cliente,origen,destino,detalle,precio_cliente,porcentaje_com
 2413,2026-12-02,Alirio,Cliente Eventual,Av 20 con 12,pueblo nuevo,,4.0,70.0,2.8,1.2,Validado,Pendiente,Pendiente
 2414,2026-12-02,Alirio,1313Bqto,Local,ribereña,,1.0,70.0,0.7,0.3,Validado,Pendiente,Pendiente
 2415,2026-12-02,Alirio,1313Bqto,Local,fundarala,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
-2417,2026-12-03,Alirio,Cliente Eventual,trabajo,casa,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
+2417,2026-12-03,Alirio,Cliente Eventual,trabajo,casa,,1.0,70.0,0.7,0.3,Validado,Pendiente,Pendiente
 2418,2026-12-03,Alirio,Rori,andres bello,parque undustrial,,5.0,70.0,3.5,1.5,Validado,Pendiente,Pendiente
-2419,2026-12-03,Alirio,Chalong Detalles,Local,Urb las trinitarias,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
+2419,2026-12-03,Alirio,Chalong Detalles,Local,Urb las trinitarias,,2.5,70.0,1.75,0.75,Validado,Pendiente,Pendiente
 2420,2026-12-03,Alirio,Monkey,Local,19 con 28,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
 2421,2026-11-30,DanielG,Chalong Case,Local,16 con 31,,3.0,70.0,2.1,0.9,Validado,Pendiente,Pendiente
 2422,2026-11-30,DanielG,Chalong Case,Local,21 con 13,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
@@ -2423,16 +2423,16 @@ id,fecha,motorizado,cliente,origen,destino,detalle,precio_cliente,porcentaje_com
 2486,2026-12-03,Deiby,1313Bqto,Local,yucural,,3.0,70.0,2.1,0.9,Validado,Pendiente,Pendiente
 2487,2026-12-03,Deiby,1313Bqto,Local,16 con 19,,1.0,70.0,0.7,0.3,Validado,Pendiente,Pendiente
 2488,2026-12-03,Deiby,1313Bqto,Local,32 con 35,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
-2489,2026-12-04,Alirio,Dra Gabriela Rizzotto,medivet,23 con 11,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
-2490,2026-12-04,Alirio,Chalong Detalles,Local,41 con 23,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
-2491,2026-12-04,Alirio,Chalong Detalles,Local,barrio union,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
-2492,2026-12-04,Alirio,Chalong Case,Local,21 con 17,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
-2493,2026-12-04,Alirio,Clinivet,katerine pire,local,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
-2494,2026-12-04,Alirio,Dra Gabriela Rizzotto,sambil,23 con 11,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
-2495,2026-12-04,Alirio,Candy Cakes Michelle,Local,plaza los abuelos,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
-2496,2026-12-04,Alirio,Candy Cakes Michelle,Local,Urb la concordia,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
-2497,2026-12-04,Alirio,Chalong Case,Local,Urb los libertadores,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
-2498,2026-12-04,Alirio,Chalong Case,Local,Av abogados con 14,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
+2489,2026-12-04,Alirio,Dra Gabriela Rizzotto,medivet,23 con 11,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
+2490,2026-12-04,Alirio,Chalong Detalles,Local,41 con 23,,3.5,70.0,2.45,1.05,Validado,Pendiente,Pendiente
+2491,2026-12-04,Alirio,Chalong Detalles,Local,barrio union,,4.0,70.0,2.8,1.2,Validado,Pendiente,Pendiente
+2492,2026-12-04,Alirio,Chalong Case,Local,21 con 17,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
+2493,2026-12-04,Alirio,Clinivet,katerine pire,local,,1.0,70.0,0.7,0.3,Validado,Pendiente,Pendiente
+2494,2026-12-04,Alirio,Dra Gabriela Rizzotto,sambil,23 con 11,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
+2495,2026-12-05,Alirio,Candy Cakes Michelle,Local,plaza los abuelos,,1.5,70.0,1.05,0.45,Validado,Pendiente,Pendiente
+2496,2026-12-05,Alirio,Candy Cakes Michelle,Local,Urb la concordia,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
+2497,2026-12-04,Alirio,Chalong Case,Local,Urb los libertadores,,1.5,70.0,1.05,0.45,Validado,Pendiente,Pendiente
+2498,2026-12-04,Alirio,Chalong Case,Local,Av abogados con 14,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
 2499,2026-12-04,DanielG,Candy Cakes Michelle,Local,37 con vnzl,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
 2500,2026-12-04,DanielG,Chalong Detalles,Local,torre finaciera,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
 2501,2026-12-04,DanielG,KingSport Maricela,centro,Av 20 co 27,,2.5,70.0,1.75,0.75,Validado,Pendiente,Pendiente
@@ -2464,9 +2464,9 @@ id,fecha,motorizado,cliente,origen,destino,detalle,precio_cliente,porcentaje_com
 2527,2026-12-04,Deiby,1313Bqto,Local,Hotel caribe suite,,5.0,70.0,3.5,1.5,Validado,Pendiente,Pendiente
 2528,2026-12-04,Deiby,1313Bqto,Local,23 y 24,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
 2529,2026-12-05,Deiby,1313Bqto,Local,transporte diana,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
-2530,2026-11-24,Alirio,Chalong Detalles,Local,terminal de pasajeros,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
-2531,2026-11-24,Alirio,Cliente Eventual,Local,las mercedes Aisha,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
+2530,2026-11-24,Alirio,Chalong Detalles,Local,terminal de pasajeros,,3.5,70.0,2.45,1.05,Validado,Pendiente,Pendiente
+2531,2026-11-24,Alirio,Cliente Eventual,Local,las mercedes Aisha,,4.0,70.0,2.8,1.2,Validado,Pendiente,Pendiente
 2532,2026-11-24,Alirio,1313Bqto,Local,16 con 39,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
-2533,2026-11-24,Alirio,Angeles Guanipa,valle ondo,13 con 13,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
+2533,2026-11-24,Alirio,Angeles Guanipa,valle ondo,13 con 13,,4.0,70.0,2.8,1.2,Validado,Pendiente,Pendiente
 2534,2026-11-24,Alirio,1313Bqto,Local,transporte Diana,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
 2535,2026-11-28,Alirio,1313Bqto,Local,transporte Diana,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
