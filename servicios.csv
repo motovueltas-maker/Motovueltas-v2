@@ -2345,12 +2345,12 @@ id,fecha,motorizado,cliente,origen,destino,detalle,precio_cliente,porcentaje_com
 2408,2026-12-02,Alirio,Chalong Case,Local,IUJO,,4.0,70.0,2.8,1.2,Validado,Pendiente,Pendiente
 2409,2026-12-02,Alirio,Dra Gabriela Rizzotto,terepaima,24 con 41,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
 2410,2026-12-02,Alirio,Pinpanpon Vanessa Barraez,Local,colinas de santa rosa,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
-2411,2026-12-02,Alirio,Chalong Case,Local,19 con 11,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
+2411,2026-12-02,Alirio,Chalong Case,Local,19 con 11 ida y vuelta,,3.0,70.0,2.1,0.9,Validado,Pendiente,Pendiente
 2412,2026-12-02,Alirio,Chalong Case,Local,residencial las trinitarias,,2.5,70.0,1.75,0.75,Validado,Pendiente,Pendiente
 2413,2026-12-02,Alirio,Cliente Eventual,Av 20 con 12,pueblo nuevo,,4.0,70.0,2.8,1.2,Validado,Pendiente,Pendiente
 2414,2026-12-02,Alirio,1313Bqto,Local,ribereña,,1.0,70.0,0.7,0.3,Validado,Pendiente,Pendiente
 2415,2026-12-02,Alirio,1313Bqto,Local,fundarala,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
-2417,2026-12-03,Alirio,Cliente Eventual,trabajo,casa,,1.0,70.0,0.7,0.3,Validado,Pendiente,Pendiente
+2417,2026-12-03,Alirio,Cliente Eventual,trabajo,casa yanes ,,1.0,70.0,0.7,0.3,Validado,Pendiente,Pendiente
 2418,2026-12-03,Alirio,Rori,andres bello,parque undustrial,,5.0,70.0,3.5,1.5,Validado,Pendiente,Pendiente
 2419,2026-12-03,Alirio,Chalong Detalles,Local,Urb las trinitarias,,2.5,70.0,1.75,0.75,Validado,Pendiente,Pendiente
 2420,2026-12-03,Alirio,Monkey,Local,19 con 28,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
