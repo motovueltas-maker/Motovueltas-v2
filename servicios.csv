@@ -2561,3 +2561,4 @@ id,fecha,motorizado,cliente,origen,destino,detalle,precio_cliente,porcentaje_com
 2625,2026-12-12,DanielG,Chalong Case,Local,19 con 24,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
 2626,2026-12-12,DanielG,Chalong Case,Local,Av vargas con 21,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
 2627,2026-12-12,DanielG,Chalong Case,Local,urb villa mora,,5.0,70.0,3.5,1.5,Validado,Pendiente,Pendiente
+2628,2026-12-12,DanielG,Chalong Detalles,Local,Cc el paseo,,1.5,70.0,1.05,0.45,Validado,Pendiente,Pendiente
