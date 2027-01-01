@@ -2508,8 +2508,8 @@ id,fecha,motorizado,cliente,origen,destino,detalle,precio_cliente,porcentaje_com
 2572,2026-11-27,Alirio,Cliente Eventual,Local,Panes,,0.0,70.0,0.0,0.0,Validado,Pendiente,Pendiente
 2573,2026-12-05,Alirio,Dra Gabriela Rizzotto,Local,Av 20 con 32,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
 2574,2026-12-03,Alirio,Cliente Eventual,Local,vueltas inyectores,,4.0,70.0,2.8,1.2,Validado,Pendiente,Pendiente
-2575,2026-12-11,sebastian,Fresas Delivery Rebeca,Local,amanda arteaga,,5.0,30.0,1.5,3.5,Validado,Pendiente,Pendiente
-2576,2026-12-11,sebastian,Fresas Delivery Rebeca,Local,Alan Indomedico,,5.0,30.0,1.5,3.5,Validado,Pendiente,Pendiente
+2575,2026-12-11,sebastian,Fresas Delivery Rebeca,Local,Villa Esmeralda (Amanda),,5.0,30.0,1.5,3.5,Validado,Pendiente,Pendiente
+2576,2026-12-11,sebastian,Fresas Delivery Rebeca,Local,Villa Morena (Alan),,5.0,30.0,1.5,3.5,Validado,Pendiente,Pendiente
 2577,2026-12-11,sebastian,1313Bqto,Local,patarata,,2.0,30.0,0.6,1.4,Validado,Pendiente,Pendiente
 2578,2026-12-09,sebastian,Pinpanpon Vanessa Barraez,Local,cementerio nuevo,,7.5,30.0,2.25,5.25,Validado,Pendiente,Pendiente
 2579,2026-12-09,sebastian,Candy Cakes Michelle,Local,19 con 23 gobernacion,,2.5,30.0,0.75,1.75,Validado,Pendiente,Pendiente
@@ -2606,8 +2606,8 @@ id,fecha,motorizado,cliente,origen,destino,detalle,precio_cliente,porcentaje_com
 2671,2026-12-11,Alirio,Chalong Case,Local,cr 27 con 26,,3.5,70.0,2.45,1.05,Validado,Pendiente,Pendiente
 2672,2026-12-11,Alirio,Candy Cakes Michelle,Local,vereda 9,,2.5,70.0,1.75,0.75,Validado,Pendiente,Pendiente
 2673,2026-12-11,Alirio,Clinivet,agro mascatas,local,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
-2674,2026-12-11,Alirio,Fresas Delivery Rebeca,Local,camagos,,2.5,70.0,1.75,0.75,Validado,Pendiente,Pendiente
-2675,2026-12-11,Alirio,Fresas Delivery Rebeca,Local,Urb rosaleda,,3.0,70.0,2.1,0.9,Validado,Pendiente,Pendiente
+2674,2026-12-11,Alirio,Fresas Delivery Rebeca,Local,Los Camagos (Adami),,2.5,70.0,1.75,0.75,Validado,Pendiente,Pendiente
+2675,2026-12-11,Alirio,Fresas Delivery Rebeca,Local,Rosaleda (Liz),,3.0,70.0,2.1,0.9,Validado,Pendiente,Pendiente
 2676,2026-12-11,Alirio,1313Bqto,Local,13 con 26a,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
 2677,2026-12-12,Alirio,Chalong Detalles,Local,19 con 24,,3.0,70.0,2.1,0.9,Validado,Pendiente,Pendiente
 2678,2026-12-12,Alirio,Candy Cakes Michelle,Local,fumigaciones del este,,3.5,70.0,2.45,1.05,Validado,Pendiente,Pendiente
@@ -2752,7 +2752,7 @@ id,fecha,motorizado,cliente,origen,destino,detalle,precio_cliente,porcentaje_com
 2817,2026-12-26,Angel,1313Bqto,Local,arca del norte,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
 2818,2026-12-26,Angel,1313Bqto,Local,60 con 15,,3.0,70.0,2.1,0.9,Validado,Pendiente,Pendiente
 2819,2026-12-26,Angel,1313Bqto,Local,miami,,2.0,70.0,1.4,0.6,Validado,Pendiente,Pendiente
-2820,2026-12-11,Esneyder,Fresas Delivery Rebeca,Local,39 con 21 (Liz),,3.0,100.0,3.0,0.0,Validado,Pendiente,Pendiente
+2820,2026-12-11,Esneyder,Fresas Delivery Rebeca,Local,39 con 21 (Dima),,3.0,100.0,3.0,0.0,Validado,Pendiente,Pendiente
 2821,2026-12-22,Deiby,Fresas Delivery Rebeca,Local,Nueva Segovia (Naily),,2.5,70.0,1.75,0.75,Validado,Pendiente,Pendiente
 2822,2026-12-22,Deiby,Fresas Delivery Rebeca,Local,Nueva Segovia (Sonia),,2.5,70.0,1.75,0.75,Validado,Pendiente,Pendiente
 2823,2026-12-22,Deiby,Fresas Delivery Rebeca,Local,Los Camagos (Adami),,2.5,70.0,1.75,0.75,Validado,Pendiente,Pendiente
